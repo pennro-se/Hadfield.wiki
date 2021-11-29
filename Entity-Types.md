@@ -1,3 +1,5 @@
+*This page was created for v0.1, if that is not the current latest version this may be out of date.*
+
 ## Types
 All Types should be referenced as strings to avoid unintended behaviours
 
